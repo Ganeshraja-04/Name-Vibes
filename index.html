@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Name Vibes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">✦ Name<span>Vibes</span></div>
+        <div class="nav-tag">DISCOVER YOUR VIBE</div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="tagline">✧ EVERY LETTER HAS A STORY ✧</div>
+
+            <h1>
+                Discover the magic<br>
+                hidden in your <span>name.</span>
+            </h1>
+
+            <p>
+                Your name is more than just letters.
+                Let's discover the personality hidden inside it.
+            </p>
+        </section>
+
+        <section class="generator">
+
+            <label for="username">ENTER YOUR NAME</label>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Type your name here..."
+                autocomplete="off"
+                value="raja"
+            >
+
+            <div class="category-heading">
+                <h3>Choose Your Vibe</h3>
+                <p>Select a category to reveal your name.</p>
+            </div>
+
+            <div class="categories">
+
+                <div class="category-card funny">
+                    <span class="emoji">😂</span>
+                    <h3>Funny</h3>
+                    <p>Your crazy side</p>
+                </div>
+
+                <div class="category-card love">
+                    <span class="emoji">❤️</span>
+                    <h3>Love</h3>
+                    <p>Your lovely side</p>
+                </div>
+
+                <div class="category-card attitude">
+                    <span class="emoji">😎</span>
+                    <h3>Attitude</h3>
+                    <p>Your bold side</p>
+                </div>
+
+                <div class="category-card friendship">
+                    <span class="emoji">🤝</span>
+                    <h3>Friendship</h3>
+                    <p>Your friendly side</p>
+                </div>
+
+            </div>
+
+            <button class="generate-btn" type="button">
+                Discover My Vibes <span>✦</span>
+            </button>
+
+        </section>
+<div class="result-container">
+    <h2>Your Name Vibes</h2>
+
+    <div id="result"></div>
+</div>
+       
+
+    </main>
+
+    <footer>
+        <p>Made with <span>♥</span> | Name Vibes © 2026</p>
+    </footer>
+    <script src="index.js"></script>
+
+</body>
+</html>

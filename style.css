@@ -322,6 +322,10 @@ footer {
 footer span {
     color: #ec4899;
 }
+footer p a{
+    color: #c084fc;
+    text-decoration: none;
+}
 
 /* Responsive design */
 
